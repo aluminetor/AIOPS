@@ -1,2 +1,19 @@
-# AutoExcel
-filtra y genera un resumen automático. Primero genero datos de ejemplo para que puedas correrlo ya mismo.
+# Laboratorio de Conectividad y AIOps
+
+Proyecto personal de estudio de automatización, redes y observabilidad. No es un producto oficial ni contiene datos empresariales. Todos los escenarios son ficticios.
+
+## Ruta de aprendizaje
+1. Python, APIs REST y clasificación de tickets.
+2. Azure VNet, redes y Datadog.
+3. Detección de anomalías con Isolation Forest.
+4. SQL, indicadores operativos y Power BI.
+
+## Inicio
+Requiere Python 3.10 o superior. Ejecuta los módulos desde la raíz del repositorio.
+- `python -m labs.tickets` — triage de incidentes.
+- `python -m labs.monitoring` — simulación de telemetría.
+- `pip install -r requirements.txt` y `python -m labs.anomalies` — análisis ML.
+- `python -m labs.kpis` — indicadores SQLite y exportación CSV.
+- `python -m unittest discover -s tests` — pruebas básicas.
+
+Consulta [la guía de prácticas](docs/roadmap.md). Los servicios cloud son opcionales; no se despliega infraestructura automáticamente.
