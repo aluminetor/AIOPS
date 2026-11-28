@@ -5,3 +5,5 @@
 - Compara una alerta fija de latencia > 100 ms con una de pérdida > 2%.
 - Opcional: crea una VNet y VM de laboratorio en Azure, restringe SSH a tu IP autorizada y usa autenticación por clave. Instala el agente Datadog siguiendo documentación oficial; guarda claves fuera de Git. Configura presupuesto y elimina recursos al terminar.
 - Entregable: diagrama, tabla de métricas y explicación de falsos positivos. No uses redes ni credenciales de terceros.
+
+La simulación genera una medición cada 15 minutos durante siete días.
