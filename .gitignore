@@ -4,3 +4,4 @@ __pycache__/
 output/
 *.db
 .ipynb_checkpoints/
+.pytest_cache/
