@@ -9,6 +9,7 @@ Proyecto personal de estudio de automatización, redes y observabilidad. No es u
 4. SQL, indicadores operativos y Power BI.
 
 ## Inicio
+Se recomienda crear un entorno virtual con `python -m venv .venv` antes de instalar dependencias.
 Requiere Python 3.10 o superior. Ejecuta los módulos desde la raíz del repositorio.
 - `python -m labs.tickets` — triage de incidentes.
 - `python -m labs.monitoring` — simulación de telemetría.
