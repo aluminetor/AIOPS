@@ -6,7 +6,7 @@
 - Reto: documentar el flujo en Jupyter o Deepnote.
 
 ## 2. Redes y observabilidad
-- Sigue networking.md. Dibuja topología, practica subnetting y compara alertas por umbral.
+- Sigue [la práctica de redes](networking.md). Dibuja topología, practica subnetting y compara alertas por umbral.
 - Reto: explorar Azure VNet, Datadog y webhooks de manera opcional y aislada.
 
 ## 3. AIOps
