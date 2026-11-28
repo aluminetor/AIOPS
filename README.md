@@ -18,3 +18,5 @@ Requiere Python 3.10 o superior. Ejecuta los módulos desde la raíz del reposit
 - `python -m unittest discover -s tests` — pruebas básicas.
 
 Consulta [la guía de prácticas](docs/roadmap.md). Los servicios cloud son opcionales; no se despliega infraestructura automáticamente.
+
+Los archivos CSV generados se guardan en `output/`.
