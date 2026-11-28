@@ -6,6 +6,8 @@ from labs.kpis import calculate
 class LabTests(unittest.TestCase):
     def test_triage(self):
         self.assertEqual(classify("Sin internet")["priority"], "P1")
+        self.assertEqual(classify("Alta latencia")["priority"], "P2")
+        self.assertEqual(classify("Problema wifi")["category"], "WiFi")
         self.assertEqual(classify("Otro")["category"], "Revisión manual")
 
     def test_telemetry(self):
