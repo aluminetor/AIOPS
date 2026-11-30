@@ -10,6 +10,7 @@ Proyecto personal de estudio de automatización, redes y observabilidad. No es u
 
 ## Inicio
 Se recomienda crear un entorno virtual con `python -m venv .venv` antes de instalar dependencias.
+En PowerShell, activa el entorno con `.\.venv\Scripts\Activate.ps1`.
 Requiere Python 3.10 o superior. Ejecuta los módulos desde la raíz del repositorio.
 - `python -m labs.tickets` — triage de incidentes.
 - `python -m labs.monitoring` — simulación de telemetría.
