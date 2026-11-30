@@ -16,6 +16,7 @@ class LabTests(unittest.TestCase):
         self.assertEqual(len(rows), 672)
         self.assertEqual(sum(r["injected_anomaly"] for r in rows), 17)
         self.assertTrue(all(0 <= r["loss_pct"] <= 100 for r in rows))
+        self.assertTrue(all(r["latency_ms"] >= 0 for r in rows))
 
     def test_kpis(self):
         a, b = calculate()
