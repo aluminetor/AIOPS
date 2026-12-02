@@ -7,3 +7,5 @@
 - Entregable: diagrama, tabla de métricas y explicación de falsos positivos. No uses redes ni credenciales de terceros.
 
 La simulación genera una medición cada 15 minutos durante siete días.
+
+El jitter mide la variación del retardo entre paquetes.
