@@ -13,7 +13,7 @@ Se recomienda crear un entorno virtual con `python -m venv .venv` antes de insta
 En Linux, activa el entorno con `source .venv/bin/activate`.
 En PowerShell, activa el entorno con `.\.venv\Scripts\Activate.ps1`.
 Para salir del entorno virtual, ejecuta `deactivate`.
-Requiere Python 3.10 o superior. Ejecuta los módulos desde la raíz del repositorio.
+Requiere Python 3.10 o superior; comprueba tu versión con `python --version`. Ejecuta los módulos desde la raíz del repositorio.
 - `python -m labs.tickets` — triage de incidentes.
 - `python -m labs.monitoring` — simulación de telemetría.
 - `pip install -r requirements.txt` y `python -m labs.anomalies` — análisis ML.
